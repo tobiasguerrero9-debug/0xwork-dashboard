@@ -14,7 +14,7 @@ export default function Home() {
   const [stats, setStats] = useState<any>(null);
 
   useEffect(() => {
-    fetch("https://api.0xwork.org/stats")
+    fetch("/api/stats")
       .then((res) => res.json())
       .then((data) => setStats(data));
   }, []);
